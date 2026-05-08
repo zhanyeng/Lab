@@ -1,0 +1,67 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=, initial-scale=1.0"> 
+    <title>Document</title> 
+    <link rel="stylesheet" href="js10.css">
+</head>
+<body>
+    <div class="getenter">
+        <form action="" class="form-backgroud"> <!-- 表单元素，action 为空表示提交到当前页面 -->
+            <div class="form-row"> <!-- 第一行：第一个输入框 -->
+                <label class="field-label" for="num1">first number:</label>
+                <input type="number" name="num1" id="num1" class="input" > <!-- 第一个数字输入框，类型为数字，ID 为 num1 -->
+            </div>
+
+            <div class="form-row"> <!-- 第二行：第二个输入框 -->
+                <label class="field-label" for="num2">second number:</label>
+                <input type="number" name="num2" id="num2" class="input"> <!-- 第二个数字输入框，类型为数字，ID 为 num2 -->
+            </div>
+
+        <div class="answer">
+            <p>sum:</p>
+            <p id="result"></p><!-- 显示结果的段落元素，ID 为 result -->
+        </div>
+
+            <div class="button">
+                <button type="button" onclick="add()" class="bt">+</button> <!-- 加法按钮，点击时调用 add() 函数 -->
+                <button type="button" onclick="subtract()" class="bt">-</button> <!-- 减法按钮，点击时调用 subtract() 函数 -->
+                <button type="button" onclick="multiply()" class="bt">*</button> <!-- 乘法按钮，点击时调用 multiply() 函数 -->
+                <button type="button" onclick="divid()" class="bt">/</button> <!-- 除法按钮，点击时调用 divid() 函数 -->
+            </div>
+        </form>
+
+        
+    </div>  
+    
+    <script> 
+        
+        function add(){ // 定义加法函数
+            var num1=parseInt(document.getElementById('num1').value); // 获取第一个输入框的值并转换为整数
+            var num2=parseInt(document.getElementById('num2').value); // 获取第二个输入框的值并转换为整数
+            var result= num1 + num2;
+             // 计算两个数字的和
+            document.getElementById('result').textContent=  result; // 将结果显示在 result 元素中
+        }
+        function subtract(){
+            var num1=parseInt(document.getElementById('num1').value); // 获取第一个输入框的值并转换为整数
+            var num2=parseInt(document.getElementById('num2').value); // 获取第二个输入框的值并转换为整数
+            var result= num1 - num2; 
+            document.getElementById('result').textContent=result;
+        } 
+        function multiply(){
+            var num1=parseInt(document.getElementById('num1').value); // 获取第一个输入框的值并转换为整数
+            var num2=parseInt(document.getElementById('num2').value); // 获取第二个输入框的值并转换为整数
+            var result= num1 * num2; 
+            document.getElementById('result').textContent=result;
+        } 
+        function divid(){
+            var num1=parseInt(document.getElementById('num1').value); // 获取第一个输入框的值并转换为整数
+            var num2=parseInt(document.getElementById('num2').value); // 获取第二个输入框的值并转换为整数
+            var result= num1 / num2; 
+            document.getElementById('result').textContent=result;
+        } 
+    </script> <!-- 脚本结束 -->
+</body> <!-- 主体结束 -->
+</html> <!-- HTML 文档结束 -->

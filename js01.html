@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 100px; height: 100px;
+            background-color: red;
+        }
+        .welcome{
+            width: 100px;
+        }
+    </style>
+    <script src="javascript.js"></script>
+    <script>
+        function welcome{
+            alert('welcome to apu')
+        }
+        function goodbye{
+            alert('goodbye')
+        }
+
+    </script>
+</head>
+<body onload="alert('welcome to apu')">
+    <form action="" method="get">
+        <input type="submit" value="submit">
+        <input type="button" value="call external js" onclick="externaljs()">
+        <input type="goodbye" value="goodbye">
+
+        <input type="button" value="welcome" 
+        onclick="alert('welcome')">
+        
+    </form>
+
+    <hr>
+    <div onclick="alert('this is a red box')"></div>
+    <ur>
+        <li>inline javascript</li>
+        <li>internal javascript</li>
+        <li>external javscript</li>
+    </ur>
+    
+</body>
+</html>
